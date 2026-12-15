@@ -1,6 +1,6 @@
 import os
 
-# Fridge text at 3am, first draft: fourth visit in 20 minutes is the tell.
+# Fridge text at 3am, revised: fourth visit in 20 minutes is the tell.
 ENTRY = "3:07 a.m. Fourth visit in 20 minutes. The leftovers haven't evolved. Eat the cold chicken or stop checking if it has forgiven you."
 
 
